@@ -1,0 +1,26 @@
+From: security-alert@paypa1.com
+To: user@example.com
+Subject: Urgent: Scan QR Code to Verify Your Account
+Authentication-Results: mx.example.com; spf=fail; dkim=fail
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============8667255781887538471=="
+
+--===============8667255781887538471==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Your account is restricted. Scan the attached QR image immediately.
+
+--===============8667255781887538471==
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="verify_qr.png"
+MIME-Version: 1.0
+
+iVBORw0KGgoAAAANSUhEUgAAAOgAAADoAQAAAADN0pXVAAAArklEQVR42u1YOxbAMAji9f53ph+N
+pkMzN6hTfExURSm4CjTaaKN/R2FxJ8jsigOr2BFFfhKnmpkw38ETmDN9vs+7EN8q9Y35ZYn5DX32
+bhbX58/VJVtf+va1+VXvZ75YwgRLW698bLPO2vUNuWKcleJ6Zc+5wwvos62jZC2+fzm3dBV/hKnA
+4vfz2EQo4gfBtPys4wfL/N9wN8g4sNT9kR9aYRzE92//vWy00a3QE+fbteIFn0uBAAAAAElFTkSu
+QmCC
+
+--===============8667255781887538471==--

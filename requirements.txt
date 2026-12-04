@@ -1,0 +1,6 @@
+streamlit
+opencv-python-headless
+python-whois
+requests
+numpy
+pymupdf
