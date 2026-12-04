@@ -59,3 +59,39 @@ phishlens/
 ├── requirements.txt       # Cloud-compatible Python dependencies
 ├── .gitignore             # Excludes local virtual environments and .db files
 └── README.md
+
+---
+
+## 🚀 Run Locally
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/SARTHAKx07/phishlens.git
+   cd phishlens
+   ```
+
+2. **Create and activate a virtual environment:**
+   ```bash
+   python -m venv venv
+   # Windows:
+   venv\Scripts\activate
+   # macOS/Linux:
+   source venv/bin/activate
+   ```
+
+3. **Install dependencies and launch the app:**
+   ```bash
+   pip install -r requirements.txt
+   streamlit run app.py
+   ```
+
+4. **Test immediately:** Use the sample scam URLs in the app sidebar or upload the test files located in the `samples/` directory.
+
+---
+
+## ⚠️ Security Design & Known Limitations
+
+* **Zero Credential Exposure:** The optional URLhaus API key is entered at runtime via a masked UI field and never stored in code or environment files committed to Git.
+* **No Client-Side JS Execution:** Link inspection uses static HTTP `HEAD` requests for safety and speed, meaning multi-stage redirects triggered solely by browser JavaScript are not executed.
+* **WHOIS Registry Limits:** Certain country-code TLDs restrict public creation dates, in which case domain age is marked `Unknown` (`+10` fallback score).
+* **Ephemeral Cloud Storage:** On free Streamlit Community Cloud instances, the local SQLite database resets when the container sleeps; use the **Export History to CSV** button to retain logs permanently.
