@@ -2,7 +2,7 @@
 
 **PhishLens** is a Python-based security triage web application that inspects suspicious website links, QR codes hidden inside images, PDFs, or camera captures, and saved `.eml` email files before a user interacts with them.
 
-> **Live Demo:** `[Add your Streamlit Cloud URL here after deployment]`
+> **Live Demo:** `> **Live Demo:** https://phishlens-sec.streamlit.app`
 
 ---
 
